@@ -1,0 +1,1 @@
+﻿document.documentElement.classList.add('js');import{initNavigation}from'./navigation.js';import{initAnimations}from'./animations.js';import{initTours}from'./tours.js';import{initBooking}from'./booking.js';initNavigation();initAnimations();initTours();initBooking();
