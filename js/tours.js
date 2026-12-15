@@ -1,0 +1,1 @@
+﻿export function initTours(){const c=[...document.querySelectorAll('[data-tour-card]')],f=document.querySelectorAll('[data-filter]');if(!c.length)return;f.forEach(x=>x.onclick=()=>{f.forEach(y=>y.setAttribute('aria-pressed','false'));x.setAttribute('aria-pressed','true');c.forEach(y=>y.hidden=x.dataset.filter!=='all'&&x.dataset.filter!==y.dataset.category)})}
